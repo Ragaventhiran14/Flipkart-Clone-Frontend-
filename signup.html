@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Flipkart Login </title>
+    <link rel="icon" href="./icon.png">
+<style>
+  /* Reset and basics */
+  body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+  }
+
+  /* Navbar (header) */
+  header {
+    background-color: #2874f0; /* Flipkart Blue */
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    color: white;
+  }
+
+  header img.logo {
+    height: 32px;
+    margin-right: 20px;
+  }
+
+  header input[type="search"] {
+    flex: 1;
+    height: 32px;
+    border-radius: 2px;
+    border: none;
+    padding: 0 10px;
+  }
+
+  header button, header a {
+    background: white;
+    color: #2874f0;
+    border: none;
+    padding: 6px 14px;
+    margin-left: 15px;
+    border-radius: 2px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  header a.more {
+    background: transparent;
+    color: white;
+    margin-left: 15px;
+    cursor: pointer;
+  }
+
+  header .cart {
+    display: flex;
+    align-items: center;
+    margin-left: 15px;
+    cursor: pointer;
+  }
+
+  header .cart svg {
+    fill: white;
+    margin-right: 5px;
+  }
+
+  /* Main container */
+.login-container {
+  display: flex;
+  max-width: 900px;
+  margin: 40px auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-radius: 6px;
+  overflow: hidden;
+  background: white;
+
+  min-height: 650px; /* increase height */
+}
+
+
+  /* Left panel */
+  .login-left {
+    background-color: #2874f0;
+    color: white;
+    flex: 1;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .login-left h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+  }
+
+  .login-left p {
+    font-size: 16px;
+    line-height: 1.4;
+    margin-bottom: 40px;
+  }
+
+  .login-left img {
+    max-width: 250px;
+    align-self: center;
+  }
+
+  /* Right panel */
+  .login-right {
+    flex: 1;
+    padding: 40px 30px;
+    padding-bottom: 50px;
+  }
+
+  .login-right input[type="text"] {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+    padding: 10px 5px;
+    margin-bottom: 15px;
+    outline: none;
+  }
+
+  .login-right button {
+    width: 100%;
+    background-color: #fb641b;
+    border: none;
+    color: white;
+    padding: 12px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+
+  .login-right small {
+    display: block;
+    font-size: 11px;
+    color: #666;
+    margin-top: 8px;
+  }
+
+  .login-right a.create-account {
+    color: #2874f0;
+    display: inline-block;
+    margin-top: 25px;
+    font-weight: bold;
+    text-decoration: none;
+  }
+
+  /* Responsive */
+@media(max-width: 768px) {
+  .login-container {
+    flex-direction: column;
+    max-width: 100%;
+    margin: 20px;
+  }
+  .login-left, .login-right {
+    flex: none;
+    width: 100%;
+    padding: 30px 20px;
+  }
+  .login-left img {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 400px) {
+  header {
+    flex-wrap: wrap;      /* allow wrapping */
+    padding: 8px 10px;
+  }
+
+  header img.logo {
+    height: 28px;          /* slightly smaller logo */
+    margin-right: 10px;
+    flex-shrink: 0;        /* prevent shrinking too much */
+  }
+
+  header input[type="search"] {
+    flex: 1 1 100%;        /* take full width in new line */
+    margin: 8px 0;
+    height: 28px;
+    font-size: 13px;
+  }
+
+  header button, header a.create-account, header a.more {
+    flex: 1 1 auto;
+    margin: 5px 5px 0 0;
+    font-size: 12px;
+    padding: 6px 8px;
+    white-space: nowrap;   /* prevent text wrapping */
+  }
+
+  /* Optional: Hide less important items if still cramped */
+  header a.more {
+    display: none;  /* hide "More" dropdown if needed */
+  }
+
+  header .cart {
+    margin-left: auto; /* push cart icon to right */
+  }
+}
+
+</style>
+</head>
+<body>
+
+<header>
+  <img class="logo" src="https://static-assets-web.flixcart.com/www/linchpin/fk-cp-zion/img/flipkart-plus_8d85f4.png" alt="Flipkart Logo" />
+  <input type="search" placeholder="Search for products, brands and more" />
+  <button>Login</button>
+  <a href="#" class="create-account">Become a Seller</a>
+  <a href="#" class="more">More ▼</a>
+  <div class="cart">
+    <!-- Simple cart icon SVG -->
+    <svg width="20" height="20" viewBox="0 0 24 24"><path d="M7 18c-1.104 0-2 .896-2 2 0 1.103.896 2 2 2s2-.897 2-2c0-1.104-.896-2-2-2zm10 0c-1.104 0-2 .896-2 2 0 1.103.896 2 2 2s2-.897 2-2c0-1.104-.896-2-2-2zM7.162 14h9.676l2.17-7.34-1.84-1.38-11.01.02L3 2H1v2h2l3.6 7.59-1.35 2.45C4.52 14.37 4 15.09 4 16c0 1.103.896 2 2 2h12v-2H7.162z"/></svg>
+    Cart
+  </div>
+
+</header>
+
+<div class="login-container">
+  <div class="login-left">
+    <h1>Login</h1>
+    <p>Get access to your Orders,<br />Wishlist and Recommendations</p>
+    <img src="https://static-assets-web.flixcart.com/www/linchpin/fk-cp-zion/img/login_img_c4a81e.png" alt="Login Illustration" />
+  </div>
+
+  <div class="login-right">
+    <input type="text" placeholder="Enter Email/Mobile number" />
+    <small>By continuing, you agree to Flipkart's <a href="#">Terms of Use</a> and <a href="#">Privacy Policy</a>.</small>
+    <button>Request OTP</button>
+    <a href="#" class="create-account">New to Flipkart? Create an account</a>
+  </di
+  v>
+</div>
+
+</body>
+</html>

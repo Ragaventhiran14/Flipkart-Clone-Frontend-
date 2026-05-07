@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Appliances Store</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f1f3f6;
+    }
+
+    /* 🔹 Banner Section */
+    .banner {
+      background: linear-gradient(to right, #fbd5c1, #a3d8ff);
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .banner-text h2 {
+      font-size: 28px;
+      color: #fff;
+      margin: 0;
+    }
+
+    .banner-text h1 {
+      font-size: 60px;
+      color: #00aaff;
+      margin: 10px 0;
+    }
+
+    .banner-text h1 span {
+      color: #0077b6;
+      font-weight: normal;
+    }
+
+    .banner-products {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+      margin-top: 40px;
+      flex-wrap: wrap;
+    }
+
+    .banner-products img {
+      width: 920px;
+      height: auto;
+    }
+
+    /* 🔹 Offer Banner */
+    .offer-banner {
+      background: #fff;
+      margin: 20px auto;
+      padding: 15px;
+      width: 80%;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .offer-banner img {
+      height: 40px;
+    }
+
+    .offer-banner p {
+      margin: 0;
+      font-size: 16px;
+      color: #333;
+    }
+
+    /* 🔹 Product Cards Section */
+    .product-section {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      gap: 20px;
+      padding: 40px 20px;
+      background-color: #f1f3f6;
+      flex-wrap: wrap;
+    }
+
+    .product-card {
+      background: linear-gradient(to bottom right, #fff5f7, #ffe4eb);
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      width: 300px;
+      text-align: center;
+      position: relative;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: contain;
+      background-color: #d41759; /* Flipkart pink-red background */
+      padding: 20px;
+    }
+
+    .product-info {
+      padding: 15px;
+    }
+
+    .product-info h3 {
+      font-size: 18px;
+      margin: 5px 0;
+      color: #000;
+    }
+
+    .product-info p {
+      color: #555;
+      margin: 0;
+    }
+
+    .product-info strong {
+      display: block;
+      color: #000;
+      font-size: 18px;
+      margin-top: 8px;
+    }
+
+    /* 🔹 Responsive Design */
+    @media (max-width: 768px) {
+      .banner-text h1 {
+        font-size: 40px;
+      }
+
+      .product-section {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .product-card {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🔹 Banner Section -->
+  <section class="banner">
+    <div class="banner-text">
+      <h2>The Biggest</h2>
+      <h1>APPLIANCES <span>store</span></h1>
+    </div>
+
+    <div class="banner-products">
+      <img src="poster/tv image.webp" alt="Fridge">
+    </div>
+  </section>
+
+  <!-- 🔹 Offer Banner -->
+  <div class="offer-banner">
+    <img src="offer-logos.png" alt="Bank Logos">
+    <p><strong>10% Instant Discount</strong> on EMI Transactions</p>
+  </div>
+
+  <!-- 🔹 Product Cards Section -->
+  <section class="product-section">
+    <div class="product-card">
+      <img src="mixer.png" alt="Mixer Grinder">
+      <div class="product-info">
+        <h3>750 W mixer grinder</h3>
+        <p>Butterfly Plus</p>
+        <strong>Just ₹3,099</strong>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="fan.png" alt="Atomberg Fan">
+      <div class="product-info">
+        <h3>Atomberg Fans</h3>
+        <p>High air delivery</p>
+        <strong>From ₹1,799</strong>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="water-purifier.png" alt="Water Purifier">
+      <div class="product-info">
+        <h3>6.2 L Water Purifier</h3>
+        <p>Aquaguard Ritz Pro 2X</p>
+        <strong>Just ₹17,999</strong>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
